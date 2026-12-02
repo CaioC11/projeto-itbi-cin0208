@@ -1,34 +1,29 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-build/
-dist/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Ambientes virtuais e segredos
+#Ambientes virtuais
 .venv/
+.venv-smogn/
 venv/
 env/
-ENV/
-.env
-.envrc
 
-# Testes e caches
+#Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
 .pytest_cache/
-.coverage
-htmlcov/
-.mypy_cache/
-.ruff_cache/
 
-# Editores
-tempCodeRunnerFile.py
+#Jupyter Notebook
+.ipynb_checkpoints/
 
-# Sistema operacional
+#Editores e Sistema Operacional
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
-# Ambiente de validação e cópias executadas
-.venv-validacao/
-resultados/notebooks/
+
+#Arquivos temporarios de verificacao
+estrutura.txt
+docs_raiz.txt
+codigo_core.txt
+resumo_resultados.txt
+check_final.txt
+freeze_smogn.txt
