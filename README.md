@@ -80,11 +80,11 @@ cd projeto-itbi-cin0208
 
 #### Passo 2: Crie um Ambiente Virtual (Recomendado)
 ```bash
-# Em Linux/macOS
+#Em Linux/macOS
 python3 -m venv .venv
 source .venv/bin/activate
 
-# Em Windows (PowerShell)
+#Em Windows (PowerShell)
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
@@ -109,7 +109,7 @@ O projeto utiliza um módulo centralizado para leitura padronizada dos dados —
 ```python
 from src.carregar_dados import carregar_dados
 
-# Carrega o CSV tratando separador (;) e decimais (vírgula/ponto)
+#Carrega o CSV tratando separador (;) e decimais (vírgula/ponto)
 df = carregar_dados()
 print(df.shape)  # (16318, 22)
 ```
